@@ -1,0 +1,1 @@
+# laba-1_6_exzamen
